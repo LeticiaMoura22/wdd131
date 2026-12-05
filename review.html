@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Thank you for your product review.">
+    <meta name="author" content="Leticia Moura">
+    <title>Review Submitted | Leticia Moura</title>
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/products.js" defer></script>
+    <script src="scripts/review.js" defer></script>
+    <script src="scripts/footer.js" defer></script>
+</head>
+<body>
+    <header class="page-header">
+        <h1>Thank You!</h1>
+    </header>
+
+    <main>
+        <div class="confirmation" id="confirmation" aria-live="polite">
+            <p>Your review has been submitted.</p>
+            <dl id="review-summary"></dl>
+            <p class="review-count" id="review-count"></p>
+            <p><a class="back-link" href="form.html">Write another review</a></p>
+        </div>
+
+        <div class="confirmation" id="missing-data" hidden>
+            <p>No review was submitted. Please <a href="form.html">complete the review form</a>.</p>
+        </div>
+    </main>
+
+    <footer class="page-footer">
+        <p>&copy; 2026 Leticia Moura</p>
+        <p>Last Modification: <span id="last-modified"></span></p>
+    </footer>
+</body>
+</html>
