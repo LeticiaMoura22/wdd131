@@ -1,0 +1,228 @@
+/* Product Review form: shared styles for form.html and review.html */
+
+:root {
+    --plum: #3A0E3F;
+    --panel: #EDE6EC;
+    --ink: #1A1A1A;
+    --optional: #1F3A8A;
+    --required: #9A1B1B;
+    --white: #ffffff;
+    --font: Lato, Verdana, Geneva, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font);
+    font-size: 1.05rem;
+    line-height: 1.5;
+    color: var(--ink);
+    background-color: var(--white);
+}
+
+.page-header,
+.page-footer {
+    background-color: var(--plum);
+    color: var(--white);
+    text-align: center;
+    padding: 1rem;
+}
+
+.page-header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.page-footer p {
+    margin: 0.25rem 0;
+}
+
+main {
+    max-width: 640px;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+}
+
+.review-form,
+.confirmation {
+    background-color: var(--panel);
+    border: 1px solid #b9aebb;
+    border-radius: 8px;
+    padding: 1.25rem;
+}
+
+.form-note {
+    margin: 0 0 1rem;
+    font-size: 0.9rem;
+}
+
+.form-field {
+    border: 0;
+    margin: 0 0 1.25rem;
+    padding: 0;
+}
+
+label,
+legend {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.35rem;
+}
+
+legend {
+    padding: 0;
+}
+
+.required-mark {
+    color: var(--required);
+}
+
+.optional,
+.hint {
+    color: var(--optional);
+    font-weight: normal;
+    font-size: 0.9rem;
+}
+
+.hint {
+    font-style: italic;
+}
+
+select,
+input[type="date"],
+input[type="text"],
+textarea {
+    width: 100%;
+    font-family: var(--font);
+    font-size: 1rem;
+    padding: 0.6rem;
+    border: 1px solid #6b5f6d;
+    border-radius: 4px;
+    background-color: var(--white);
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Star rating */
+.rating-options {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.25rem;
+    text-align: center;
+}
+
+.rating-option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.stars {
+    font-size: 1rem;
+    letter-spacing: -0.05em;
+    cursor: pointer;
+    margin-bottom: 0.35rem;
+}
+
+.rating-option input[type="radio"] {
+    width: 1.4rem;
+    height: 1.4rem;
+    margin: 0;
+    accent-color: var(--plum);
+    cursor: pointer;
+}
+
+/* Checkboxes */
+.checkbox-option {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.5rem;
+}
+
+.checkbox-option input[type="checkbox"] {
+    width: 1.3rem;
+    height: 1.3rem;
+    margin: 0;
+    accent-color: var(--plum);
+    cursor: pointer;
+}
+
+.checkbox-option label {
+    font-weight: normal;
+    margin: 0;
+    cursor: pointer;
+}
+
+/* Submit button */
+.form-actions input[type="submit"],
+.back-link {
+    display: block;
+    width: 100%;
+    padding: 0.85rem;
+    font-family: var(--font);
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: var(--white);
+    background-color: var(--plum);
+    border: 0;
+    border-radius: 4px;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.form-actions input[type="submit"]:hover,
+.back-link:hover {
+    background-color: #5a1f62;
+}
+
+a {
+    color: var(--optional);
+}
+
+:focus-visible {
+    outline: 3px solid var(--optional);
+    outline-offset: 2px;
+}
+
+/* Confirmation page */
+.confirmation dl {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.25rem 1rem;
+    margin: 1rem 0;
+}
+
+.confirmation dt {
+    font-weight: bold;
+}
+
+.confirmation dd {
+    margin: 0 0 0.75rem;
+}
+
+.review-count {
+    font-weight: bold;
+}
+
+/* Wider screens */
+@media (min-width: 700px) {
+    .page-header h1 {
+        font-size: 2.4rem;
+    }
+
+    .review-form,
+    .confirmation {
+        padding: 1.75rem 2rem;
+    }
+
+    .confirmation dl {
+        grid-template-columns: 220px 1fr;
+    }
+}

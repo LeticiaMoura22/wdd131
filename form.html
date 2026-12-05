@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Share your experience with a product by submitting a short review.">
+    <meta name="author" content="Leticia Moura">
+    <title>Product Review | Leticia Moura</title>
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/products.js" defer></script>
+    <script src="scripts/form.js" defer></script>
+    <script src="scripts/footer.js" defer></script>
+</head>
+<body>
+    <header class="page-header">
+        <h1>Product Review</h1>
+    </header>
+
+    <main>
+        <form class="review-form" action="review.html" method="get">
+            <p class="form-note"><span class="required-mark" aria-hidden="true">*</span> Required field</p>
+
+            <div class="form-field">
+                <label for="product">Product Name <span class="required-mark" aria-hidden="true">*</span></label>
+                <select id="product" name="product" required>
+                    <option value="" disabled selected>Select a Product ...</option>
+                </select>
+            </div>
+
+            <fieldset class="form-field">
+                <legend>Overall Rating <span class="required-mark" aria-hidden="true">*</span></legend>
+                <div class="rating-options">
+                    <div class="rating-option">
+                        <label for="rating-1" class="stars">&star;</label>
+                        <input type="radio" id="rating-1" name="rating" value="1" required>
+                    </div>
+                    <div class="rating-option">
+                        <label for="rating-2" class="stars">&star;&star;</label>
+                        <input type="radio" id="rating-2" name="rating" value="2">
+                    </div>
+                    <div class="rating-option">
+                        <label for="rating-3" class="stars">&star;&star;&star;</label>
+                        <input type="radio" id="rating-3" name="rating" value="3">
+                    </div>
+                    <div class="rating-option">
+                        <label for="rating-4" class="stars">&star;&star;&star;&star;</label>
+                        <input type="radio" id="rating-4" name="rating" value="4">
+                    </div>
+                    <div class="rating-option">
+                        <label for="rating-5" class="stars">&star;&star;&star;&star;&star;</label>
+                        <input type="radio" id="rating-5" name="rating" value="5">
+                    </div>
+                </div>
+            </fieldset>
+
+            <div class="form-field">
+                <label for="install-date">Date of Installation <span class="required-mark" aria-hidden="true">*</span></label>
+                <input type="date" id="install-date" name="installDate" required>
+            </div>
+
+            <fieldset class="form-field">
+                <legend>
+                    Which features did you find useful in the product?
+                    <em class="hint">(Check all that apply)</em>
+                </legend>
+                <div class="checkbox-option">
+                    <input type="checkbox" id="feature-durability" name="features" value="durability">
+                    <label for="feature-durability">Durability</label>
+                </div>
+                <div class="checkbox-option">
+                    <input type="checkbox" id="feature-ease" name="features" value="ease-of-use">
+                    <label for="feature-ease">Ease of Use</label>
+                </div>
+                <div class="checkbox-option">
+                    <input type="checkbox" id="feature-performance" name="features" value="performance">
+                    <label for="feature-performance">Performance</label>
+                </div>
+                <div class="checkbox-option">
+                    <input type="checkbox" id="feature-design" name="features" value="design">
+                    <label for="feature-design">Design</label>
+                </div>
+            </fieldset>
+
+            <div class="form-field">
+                <label for="review-text">Written Review <span class="optional">(Optional)</span></label>
+                <textarea id="review-text" name="review" rows="6"></textarea>
+            </div>
+
+            <div class="form-field">
+                <label for="user-name">Your Name <span class="optional">(Optional)</span></label>
+                <input type="text" id="user-name" name="userName" autocomplete="name">
+            </div>
+
+            <div class="form-actions">
+                <input type="submit" value="Post Review">
+            </div>
+        </form>
+    </main>
+
+    <footer class="page-footer">
+        <p>&copy; 2026 Leticia Moura</p>
+        <p>Last Modification: <span id="last-modified"></span></p>
+    </footer>
+</body>
+</html>
